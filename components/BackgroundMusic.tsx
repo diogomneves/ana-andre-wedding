@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 export const START_MUSIC_EVENT = "wedding:start-music";
 
-const YOUTUBE_ID = "f4H7zhyuIog";
+const YOUTUBE_ID = "4uj8bLek5UI";
 
 type YTPlayer = {
   playVideo: () => void;
